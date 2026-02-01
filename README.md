@@ -1,3 +1,52 @@
+animeverse/
+├── package.json
+├── package-lock.json
+├── .env.example
+├── .gitignore
+├── index.js (main entry point)
+├── README.md
+├── src/
+│   ├── config/
+│   │   ├── database.js
+│   │   └── index.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Anime.js
+│   │   ├── Manga.js
+│   │   └── Review.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── userController.js
+│   │   ├── animeController.js
+│   │   ├── mangaController.js
+│   │   └── reviewController.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── userRoutes.js
+│   │   ├── animeRoutes.js
+│   │   ├── mangaRoutes.js
+│   │   └── reviewRoutes.js
+│   ├── middleware/
+│   │   └── auth.js
+│   ├── utils/
+│   │   ├── jwt.js
+│   │   └── helpers.js
+│   └── validations/
+│       └── index.js
+├── tests/
+│   ├── unit/
+│   └── integration/
+├── docs/
+└── public/
+    └── uploads/
+
+
+
+
+
+
+
+
 # AnimeVerse API
 
 Anime & Manga Fan Website API built with Node.js, Express, and MongoDB.
